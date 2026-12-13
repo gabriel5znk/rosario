@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Fondo -->
+  <rect width="512" height="512" rx="96" fill="#0D0D15"/>
+
+  <!-- Marco ornamental -->
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#D4A574" stroke-width="5"/>
+  <rect x="38" y="38" width="436" height="436" rx="64" fill="none" stroke="#8B7355" stroke-width="2"/>
+
+  <!-- Halo sutil detrás de la cruz -->
+  <circle cx="256" cy="212" r="120" fill="#181C2E" stroke="#8B7355" stroke-width="2.5"/>
+  <circle cx="256" cy="212" r="96" fill="#222842"/>
+
+  <!-- Sombra/relieve de la cruz -->
+  <path d="M238 96 L282 96 L278 424 L242 424 Z" fill="#8B7355"/>
+  <path d="M142 192 L378 192 L378 236 L142 236 Z" fill="#8B7355"/>
+
+  <!-- Cruz Latina estilizada -->
+  <path d="M234 92 L278 92 L274 420 L238 420 Z" fill="#F0E3CE"/>
+  <path d="M138 188 L374 188 L374 232 L138 232 Z" fill="#F0E3CE"/>
+
+  <!-- Remates / serifs de la cruz -->
+  <rect x="226" y="84" width="60" height="14" rx="4" fill="#D4A574"/>
+  <rect x="230" y="414" width="52" height="14" rx="4" fill="#D4A574"/>
+  <rect x="130" y="180" width="14" height="60" rx="4" fill="#D4A574"/>
+  <rect x="368" y="180" width="14" height="60" rx="4" fill="#D4A574"/>
+
+  <!-- Detalle central (bermellón y pergamino) -->
+  <polygon points="256,184 282,210 256,236 230,210" fill="#E85D35" stroke="#0D0D15" stroke-width="3"/>
+  <circle cx="256" cy="210" r="7" fill="#F0E3CE"/>
+</svg>

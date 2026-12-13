@@ -1250,3 +1250,12 @@ function highlightBead(beadId) {
         currentElem.classList.add("active");
     }
 }
+
+// Registro de Service Worker para PWA
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {
+            // Registro silencioso si el entorno no soporta Service Workers (ej. file://)
+        });
+    });
+}
